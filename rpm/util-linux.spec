@@ -473,6 +473,7 @@ exit 0
 %{_bindir}/eject
 %{_bindir}/lslocks
 %{_bindir}/utmpdump
+%{_bindir}/waitpid
 %{_bindir}/whereis
 
 %{_sbindir}/readprofile
@@ -483,6 +484,8 @@ exit 0
 %{_sbindir}/switch_root
 %{_sbindir}/losetup
 %{_sbindir}/blkid
+%{_sbindir}/blkpr
+%{_sbindir}/blkzone
 %{_sbindir}/findfs
 %{_sbindir}/zramctl
 %{_bindir}/choom
