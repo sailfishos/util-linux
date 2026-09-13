@@ -417,7 +417,6 @@ exit 0
 %{_bindir}/unshare
 %{_sbindir}/sfdisk
 
-%{_sbindir}/raw
 %{_bindir}/wdctl
 %{_sbindir}/chcpu
 %{_sbindir}/fdisk
